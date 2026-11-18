@@ -19,74 +19,80 @@ This repository accompanies [Toenta Blog](https://toenta.blogspot.com/), which p
 
 ## Article index
 
-The titles below are based on the URL slugs supplied from the blog sitemap. Where a URL slug ends mid-title, the title is marked with an ellipsis; confirm the exact displayed title on the article page before publishing this index as a verified title list.
+> **Last synced:** 18 November 2026 - 36 posts.
+> Titles and links below come from the Toenta Blog post feed. Entries are grouped by topic and listed newest first within each section.
 
 ### AI & Programming
 
-- [Build an AI Android App With Gemini and n8n (No Coding)](https://toenta.blogspot.com/2026/11/build-ai-android-app-gemini-n8n-kodular-guide.html)
-- [How Small Businesses Can Start Using AI in 30 Days](https://toenta.blogspot.com/2026/11/30-day-ai-plan-for-small-businesses.html)
-- [Best AI Tools for Creativity and Brainstorming](https://toenta.blogspot.com/2026/11/best-ai-tools-for-creativity-and.html)
-- [Supercharge Your Productivity with AI Workflow Automation in 2026](https://toenta.blogspot.com/2026/10/ai-workflow-automation-2026-ultimate.html)
-- [Best AI Tools for Image Generation & Art (2026 Guide)](https://toenta.blogspot.com/2026/10/best-ai-tools-for-image-generation-and.html)
-- [Best AI Tools for Article & Blog Writing (SEO Guide)](https://toenta.blogspot.com/2026/10/best-ai-tools-for-article-and-blog.html)
-- [Which AI Is Best for Programming?](https://toenta.blogspot.com/2026/10/which-ai-is-best-for-programming.html)
+- [Build Full-Stack Android Apps with Google AI Studio (2026 Guide)](https://toenta.blogspot.com/2026/11/build-full-stack-android-apps-google-ai-studio-firebase.html)
+- [Build an AI App in Kodular Without Code (2026 Guide)](https://toenta.blogspot.com/2026/11/build-ai-android-app-gemini-n8n-kodular-guide.html)
+- [30-Day AI Plan for Small Businesses: A Simple Starter Guide](https://toenta.blogspot.com/2026/11/30-day-ai-plan-for-small-businesses.html)
+- [Best AI Tools for Creativity and Brainstorming (2026)](https://toenta.blogspot.com/2026/11/best-ai-tools-for-creativity-and.html)
+- [AI Workflow Automation in 2026: Tools, Trends & Guide](https://toenta.blogspot.com/2026/10/ai-workflow-automation-2026-ultimate.html)
+- [Best AI Video Tools in 2026: Runway vs Veo vs Pika](https://toenta.blogspot.com/2026/10/which-ai-tool-is-best-for-video.html)
+- [Best AI Image Generators 2026: Midjourney vs ChatGPT vs SD](https://toenta.blogspot.com/2026/10/best-ai-tools-for-image-generation-and.html)
+- [Best AI Tools for Article / Blog Writing: Content Creator's Guide](https://toenta.blogspot.com/2026/10/best-ai-tools-for-article-and-blog.html)
+- [Which AI is Best for Programming | Comparison Guide (2026 Guide)](https://toenta.blogspot.com/2026/10/which-ai-is-best-for-programming.html)
+
+### Android 17 & On-Device AI
+
+- [Android 17 AppFunctions & Android MCP: Complete Guide 2026](https://toenta.blogspot.com/2026/11/android-17-appfunctions-android-mcp-guide-2026.html)
 
 ### Blogging Tips n Tricks
 
 - [ChatGPT Search vs Google: What Bloggers Should Do](https://toenta.blogspot.com/2026/11/chatgpt-search-vs-google-what-bloggers.html)
-- [How to Write CLean HTML/CSS Blog Widgets Using AI](https://toenta.blogspot.com/2026/11/how-to-write-clean-htmlcss-blog-widgets.html)
+- [Best AI for Custom Blogger HTML & CSS: Claude vs Gemini vs GPT-4o](https://toenta.blogspot.com/2026/11/how-to-write-clean-htmlcss-blog-widgets.html)
 
 ### App Features & UI
 
-- [How to Create a Dynamic App Introduction](https://toenta.blogspot.com/2026/10/how-to-create-dynamic-app-introduction.html)
-- [How to Convert Any Website into an Android ...](https://toenta.blogspot.com/2026/10/how-to-convert-any-website-into-android.html)
-- [How to Add High-Quality Lottie ...](https://toenta.blogspot.com/2026/10/how-to-add-high-quality-lottie.html)
-- [How to Create Custom Dynamic List Views](https://toenta.blogspot.com/2026/10/how-to-create-custom-dynamic-list-views.html)
-- [How to Open External Apps and Pass ...](https://toenta.blogspot.com/2026/10/how-to-open-external-apps-and-pass.html)
+- [Create an Onboarding Intro Slider in Kodular (2026 Guide)](https://toenta.blogspot.com/2026/10/how-to-create-dynamic-app-introduction.html)
+- [How to Convert Any Website Into an Android App Using WebViewer](https://toenta.blogspot.com/2026/10/how-to-convert-any-website-into-android.html)
+- [Custom App Icons & Splash Screens in Kodular (2026 Guide)](https://toenta.blogspot.com/2026/10/kodular-app-icon-splash-screen-guide.html)
+- [How to Add High-Quality Lottie Animations in Kodular & Thunkable](https://toenta.blogspot.com/2026/10/kodular-lottie-animation-tutorial.html)
+- [How to Create Custom Dynamic List Views with Images in Kodular](https://toenta.blogspot.com/2026/10/kodular-custom-list-view-images-cards-guide.html)
+- [How to Open External Apps & Pass Intents in Kodular](https://toenta.blogspot.com/2026/10/kodular-activity-starter-tutorial-maps-browser-calls.html)
 
 ### Data & Storage
 
-- [How to Read, Write, and Manage Local ...](https://toenta.blogspot.com/2026/10/how-to-read-write-and-manage-local.html)
-- [How to Build Offline Data Caching ...](https://toenta.blogspot.com/2026/10/how-to-build-offline-data-caching.html)
-- [TinyDB vs CloudDB: How to Choose the Right ...](https://toenta.blogspot.com/2026/10/tinydb-vs-clouddb-how-to-choose-right.html)
+- [Kodular File Component: Read, Write & Delete Text Files](https://toenta.blogspot.com/2026/10/how-to-read-write-and-manage-local.html)
+- [How to Build Offline Data Caching System in Kodular & Thunkable](https://toenta.blogspot.com/2026/10/kodular-offline-caching-tinydb-web-api-guide.html)
+- [TinyDB vs CloudDB: Choose the Right Database for Your Kodular App](https://toenta.blogspot.com/2026/10/tinydb-vs-clouddb-kodular-which-database.html)
 
 ### APIs & JSON
 
-- [How to Parse Complex Nested JSON Arrays](https://toenta.blogspot.com/2026/10/how-to-parse-complex-nested-json-arrays.html)
-- [How to Parse JSON Data and Web API ...](https://toenta.blogspot.com/2026/10/how-to-parse-json-data-and-web-api.html)
+- [How to Parse Complex Nested JSON Arrays in Kodular and Thunkable](https://toenta.blogspot.com/2026/10/how-to-parse-complex-nested-json-arrays.html)
+- [Parse JSON Data & Web API Responses in Kodular and Thunkable](https://toenta.blogspot.com/2026/10/kodular-json-api-tutorial-web-component-dictionary.html)
 
 ### Firebase & Cloud Data
 
-- [How to Create a Secure Firebase User ...](https://toenta.blogspot.com/2026/10/how-to-create-secure-firebase-user.html)
-- [Step-by-Step Guide: How to Connect Your ...](https://toenta.blogspot.com/2026/10/step-by-step-guide-how-to-connect-your.html)
+- [How to Create a Secure Firebase User Login System in Kodular](https://toenta.blogspot.com/2026/10/kodular-firebase-authentication-login-sign-up-tutorial.html)
+- [Kodular Firebase Realtime Database Tutorial (Secure Setup)](https://toenta.blogspot.com/2026/10/kodular-firebase-realtime-database-tutorial-secure-setup.html)
 
 ### Google Play & Monetization
 
-- [How to Integrate Google Play In-App ... (URL variant 1)](https://toenta.blogspot.com/2026/10/how-to-integrate-google-play-in-app_0666176563.html)
-- [How to Build an Automatic In-App Update](https://toenta.blogspot.com/2026/10/how-to-build-automatic-in-app-update.html)
-- [How to Integrate Google Play In-App ... (URL variant 2)](https://toenta.blogspot.com/2026/10/how-to-integrate-google-play-in-app.html)
+- [How to Integrate Google In-App Billing in Kodular & Thunkable](https://toenta.blogspot.com/2026/10/how-to-integrate-google-play-in-app_0666176563.html)
+- [Kodular In-App Update Checker Tutorial (JSON + Web Component)](https://toenta.blogspot.com/2026/10/how-to-build-automatic-in-app-update.html)
 
 ### Notifications
 
-- [How to Integrate OneSignal Push ...](https://toenta.blogspot.com/2026/10/how-to-integrate-onesignal-push.html)
+- [Integrate OneSignal Push Notifications in Kodular & Thunkable](https://toenta.blogspot.com/2026/10/kodular-push-notifications-onesignal-guide.html)
 
 ### Extensions & Configuration
 
-- [How to Prepare and Configure a Custom App ...](https://toenta.blogspot.com/2026/10/how-to-prepare-and-configure-custom-app.html)
-- [The Ultimate Guide to Managing AIX ...](https://toenta.blogspot.com/2026/10/the-ultimate-guide-to-managing-aix.html)
+- [Managing AIX Extensions in Kodular, Thunkable & AppyBuilder](https://toenta.blogspot.com/2026/10/managing-aix-extensions-kodular-app-inventor.html)
 
 ### Kodular Projects & Troubleshooting
 
-- [Building an AI-Powered Mobile App in Kodular and Thunkable with Code](https://toenta.blogspot.com/2026/11/building-ai-powered-mobile-app-in.html)
 - [Build an AI Chatbot App in Kodular: Gemini API Tutorial](https://toenta.blogspot.com/2026/11/build-ai-chatbot-app-in-kodular-gemini.html)
-- [How to Create a Custom Dark Mode Theme Toggle in Kodular](https://toenta.blogspot.com/2026/11/how-to-create-custom-dark-mode-theme.html)
+- [Build an AI-Powered App in Kodular without Code (2026 Guide)](https://toenta.blogspot.com/2026/11/building-ai-powered-mobile-app-in.html)
+- [How to Build a Seamless Dark Mode Toggle in Kodular with TinyDB](https://toenta.blogspot.com/2026/11/how-to-create-custom-dark-mode-theme.html)
 - [How to Create a Secure Local App Lock PIN Screen in Kodular](https://toenta.blogspot.com/2026/11/how-to-create-secure-local-app-lock-pin.html)
-- [How to Prepare and Export Your Kodular ...](https://toenta.blogspot.com/2026/10/how-to-prepare-and-export-your-kodular.html)
-- [How to Fix Common Build Failed Errors](https://toenta.blogspot.com/2026/10/how-to-fix-common-build-failed-errors.html)
+- [A Guide to Publish Kodular & Thunkable Apps on Google Play Store](https://toenta.blogspot.com/2026/10/how-to-prepare-and-export-your-kodular.html)
+- [How to Fix Common Build Failed Errors in Kodular and Thunkable](https://toenta.blogspot.com/2026/10/how-to-fix-common-build-failed-errors.html)
 
 ### Performance
 
-- [How to Optimize Android App Performance](https://toenta.blogspot.com/2026/10/how-to-optimize-android-app-performance.html)
+- [Make Your Kodular App Faster: Fix Lag and Crashes](https://toenta.blogspot.com/2026/10/how-to-optimize-android-app-performance.html)
 
 ## Practical development checklist
 
