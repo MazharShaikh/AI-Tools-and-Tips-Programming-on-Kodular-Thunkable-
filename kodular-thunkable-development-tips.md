@@ -19,7 +19,7 @@ This repository accompanies [Toenta Blog](https://toenta.blogspot.com/), which p
 
 ## Article index
 
-> **Last synced:** 18 November 2026 - 36 posts.
+> **Last synced:** 23 November 2026 - 37 posts.
 > Titles and links below come from the Toenta Blog post feed. Entries are grouped by topic and listed newest first within each section.
 
 ### AI & Programming
@@ -70,6 +70,7 @@ This repository accompanies [Toenta Blog](https://toenta.blogspot.com/), which p
 
 ### Google Play & Monetization
 
+- [Update Kodular and Thunkable Apps to Android 16 (API 36) for Google Play in 2026](https://toenta.blogspot.com/2026/11/update-kodular-thunkable-apps-android-16-api-36-google-play.html)
 - [How to Integrate Google In-App Billing in Kodular & Thunkable](https://toenta.blogspot.com/2026/10/how-to-integrate-google-play-in-app_0666176563.html)
 - [Kodular In-App Update Checker Tutorial (JSON + Web Component)](https://toenta.blogspot.com/2026/10/how-to-build-automatic-in-app-update.html)
 
