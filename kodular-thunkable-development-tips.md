@@ -19,7 +19,7 @@ This repository accompanies [Toenta Blog](https://toenta.blogspot.com/), which p
 
 ## Article index
 
-> **Last synced:** 23 November 2026 - 37 posts.
+> **Last synced:** 26 November 2026 - 39 posts.
 > Titles and links below come from the Toenta Blog post feed. Entries are grouped by topic and listed newest first within each section.
 
 ### AI & Programming
@@ -36,6 +36,8 @@ This repository accompanies [Toenta Blog](https://toenta.blogspot.com/), which p
 
 ### Android 17 & On-Device AI
 
+- [Build On-Device AI Agents in Android with Gemini Nano (2026)](https://toenta.blogspot.com/2026/11/build-on-device-ai-agents-android-gemini-nano-ml-kit.html)
+- [Android MCP & AppFunctions: Build AI Agent-Ready Android Apps (2026)](https://toenta.blogspot.com/2026/11/android-mcp-appfunctions-gemini-ai-agents-android-apps.html)
 - [Android 17 AppFunctions & Android MCP: Complete Guide 2026](https://toenta.blogspot.com/2026/11/android-17-appfunctions-android-mcp-guide-2026.html)
 
 ### Blogging Tips n Tricks
