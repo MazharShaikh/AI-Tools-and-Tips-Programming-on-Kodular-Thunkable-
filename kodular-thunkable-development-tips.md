@@ -19,11 +19,12 @@ This repository accompanies [Toenta Blog](https://toenta.blogspot.com/), which p
 
 ## Article index
 
-> **Last synced:** 5 December 2026 - 40 posts.
+> **Last synced:** 11 December 2026 - 41 posts.
 > Titles and links below come from the Toenta Blog post feed. Entries are grouped by topic and listed newest first within each section.
 
 ### AI & Programming
 
+- [Stop Collecting AI Tools: You Only Need These 3](https://toenta.blogspot.com/2026/12/stop-collecting-ai-tools-you-only-need.html)
 - [Build Full-Stack Android Apps with Google AI Studio (2026 Guide)](https://toenta.blogspot.com/2026/11/build-full-stack-android-apps-google-ai-studio-firebase.html)
 - [Build an AI App in Kodular Without Code (2026 Guide)](https://toenta.blogspot.com/2026/11/build-ai-android-app-gemini-n8n-kodular-guide.html)
 - [30-Day AI Plan for Small Businesses: A Simple Starter Guide](https://toenta.blogspot.com/2026/11/30-day-ai-plan-for-small-businesses.html)
